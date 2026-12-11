@@ -33,13 +33,13 @@ namespace c2d {
 
         ~Renderer() override;
 
-        virtual void draw(VertexArray *vertexArray, const Transform &transform, Texture *texture) {};
+        virtual void draw(VertexArray *, const Transform &, Texture *) {};
 
         virtual void clear() {};
 
         virtual void flip(bool draw = true, bool process_inputs = true);
 
-        virtual void delay(unsigned int millis) {};
+        virtual void delay(unsigned int) {};
 
         virtual void delayUs(unsigned int micros) {
             if (micros < 1000) micros = 1000;
@@ -53,7 +53,7 @@ namespace c2d {
         virtual void setClearColor(const Color &color);
 
         // SDL2 only
-        virtual void setFullscreen(bool value) {}
+        virtual void setFullscreen(bool) {}
 
         Color getClearColor() const;
 
