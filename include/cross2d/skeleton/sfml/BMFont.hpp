@@ -59,7 +59,7 @@ namespace c2d {
             return false;
         }
 
-        bool loadFromMemory(const void *data, std::size_t size) override {
+        bool loadFromMemory(const void *, std::size_t) override {
             printf("BMFont::loadFromMemory: not implemented...\n");
             return false;
         }
@@ -82,7 +82,7 @@ namespace c2d {
 
         void setFilter(Texture::Filter filter) override;
 
-        bool setCurrentSize(unsigned int characterSize) const override {
+        bool setCurrentSize(unsigned int) const override {
             return true;
         };
 
