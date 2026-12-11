@@ -16,7 +16,7 @@ namespace c2d {
 
         virtual ~Cond() = default;
 
-        virtual int wait(Mutex *mutex) {
+        virtual int wait(Mutex *) {
             printf("c2d::Cond:wait: unimplemented\n");
             return -1;
         };
