@@ -39,31 +39,31 @@ public:
         return m_pixelsPerMeter;
     }
 
-    void setScale(float factorX, float factorY) override {
+    void setScale(float, float) override {
         printf("PhysicsWorld::setScale: not implemented\n");
     }
 
-    void setScale(const c2d::Vector2f &factors) override {
+    void setScale(const c2d::Vector2f &) override {
         printf("PhysicsWorld::setScale: not implemented\n");
     }
 
-    void setSize(const c2d::Vector2f &size) override {
+    void setSize(const c2d::Vector2f &) override {
         printf("PhysicsWorld::setSize: not implemented\n");
     }
 
-    void setSize(float width, float height) override {
+    void setSize(float, float) override {
         printf("PhysicsWorld::setSize: not implemented\n");
     }
 
-    void setOrigin(const c2d::Origin &origin) override {
+    void setOrigin(const c2d::Origin &) override {
         printf("PhysicsWorld::setOrigin: not implemented\n");
     }
 
-    void setOriginVector(float x, float y) override {
+    void setOriginVector(float, float) override {
         printf("PhysicsWorld::setOriginVector: not implemented\n");
     }
 
-    void setOriginVector(const c2d::Vector2f &origin) override {
+    void setOriginVector(const c2d::Vector2f &) override {
         printf("PhysicsWorld::setOriginVector: not implemented\n");
     }
 
