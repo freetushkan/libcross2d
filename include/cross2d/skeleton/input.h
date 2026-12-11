@@ -90,7 +90,7 @@ namespace c2d {
 
         virtual Player *update();
 
-        virtual int waitButton(int player = 0) { return -1; };
+        virtual int waitButton(int = 0) { return -1; };
 
         virtual unsigned int getButtons(int player = 0);
 
@@ -120,11 +120,11 @@ namespace c2d {
         virtual void setKeyboardMapping(const std::vector<ButtonMapping> &mapping);
 
     protected:
-        virtual Vector2f getAxisState(const Player &player, int xAxis, int yAxis) { return {}; };
+        virtual Vector2f getAxisState(const Player &, int, int) { return {}; };
 
-        virtual int getButtonState(const Player &player, int button) { return false; };
+        virtual int getButtonState(const Player &, int) { return false; };
 
-        virtual int getKeyState(int key) { return false; };
+        virtual int getKeyState(int) { return false; };
 
         virtual Vector2f getTouch() { return {}; };
 
