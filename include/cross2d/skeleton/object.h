@@ -77,51 +77,51 @@ namespace c2d {
 
         virtual c2d::Vector2f getSize() { return v2_dummy; };
 
-        virtual void setSize(const c2d::Vector2f &size) {};
+        virtual void setSize(const c2d::Vector2f &) {};
 
-        virtual void setSize(float width, float height) {};
+        virtual void setSize(float, float) {};
 
         virtual const Vector2f &getPosition() const { return v2_dummy; };
 
-        virtual void setPosition(float x, float y) {};
+        virtual void setPosition(float, float) {};
 
-        virtual void setPosition(const Vector2f &position) {};
+        virtual void setPosition(const Vector2f &) {};
 
         virtual float getRotation() const { return v2_dummy.x; };
 
-        virtual void setRotation(float angle) {};
+        virtual void setRotation(float) {};
 
         virtual const Vector2f &getScale() const { return v2_dummy; };
 
-        virtual void setScale(float factorX, float factorY) {};
+        virtual void setScale(float, float) {};
 
-        virtual void setScale(const Vector2f &factors) {};
+        virtual void setScale(const Vector2f &) {};
 
-        virtual void move(float offsetX, float offsetY) {};
+        virtual void move(float, float) {};
 
-        virtual void move(const Vector2f &offset) {};
+        virtual void move(const Vector2f &) {};
 
-        virtual void rotate(float angle) {};
+        virtual void rotate(float) {};
 
-        virtual void scale(float factorX, float factorY) {};
+        virtual void scale(float, float) {};
 
-        virtual void scale(const Vector2f &factor) {};
+        virtual void scale(const Vector2f &) {};
 
-        virtual void setOrigin(const Origin &origin) {};
+        virtual void setOrigin(const Origin &) {};
 
         virtual Origin getOrigin() const { return Origin::TopLeft; };
 
         virtual const Color &getFillColor() const { return col_dummy; };
 
-        virtual void setFillColor(const Color &color) {};
+        virtual void setFillColor(const Color &) {};
 
         virtual const Color &getOutlineColor() const { return col_dummy; };
 
-        virtual void setOutlineColor(const Color &color) {};
+        virtual void setOutlineColor(const Color &) {};
 
         virtual float getOutlineThickness() const { return v2_dummy.x; };
 
-        virtual void setOutlineThickness(float thickness) {};
+        virtual void setOutlineThickness(float) {};
 
         virtual uint8_t getAlpha() { return 0; };
 
