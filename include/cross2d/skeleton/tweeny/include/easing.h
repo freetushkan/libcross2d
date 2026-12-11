@@ -135,7 +135,7 @@ namespace tweeny {
              */
             static constexpr struct steppedEasing {
                 template<typename T>
-                static T run(float position, T start, T end) {
+                static T run(float, T start, T) {
                     return start;
                 }
             } stepped = steppedEasing{};
