@@ -33,10 +33,10 @@ namespace c2d {
 
         virtual int lock(uint8_t **pixels, int *pitch = nullptr, IntRect rect = IntRect());
 
-        virtual void unlock(const uint8_t *pixels = nullptr) {
+        virtual void unlock(const uint8_t * = nullptr) {
         };
 
-        virtual int resize(const Vector2i &size, bool keepPixels = false) { return -1; };
+        virtual int resize(const Vector2i &, bool = false) { return -1; };
 
         virtual int save(const std::string &path);
 
