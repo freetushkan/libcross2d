@@ -13,7 +13,7 @@ namespace c2d {
 
         typedef int (*Function)(void *data);
 
-        Thread(Function fn, void *data) {};
+        Thread(Function, void *) {};
 
         virtual ~Thread() = default;
 
