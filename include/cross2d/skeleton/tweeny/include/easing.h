@@ -172,7 +172,7 @@ namespace tweeny {
                 }
 
                 template<typename T>
-                static typename std::enable_if<!supports_arithmetic_operations<T>::value, T>::type run(float position, T start, T end) {
+                static typename std::enable_if<!supports_arithmetic_operations<T>::value, T>::type run(float, T start, T) {
                     return start;
                 }
             } def = defaultEasing{};
