@@ -92,7 +92,7 @@ static void __config_locale_override(void)
 
 #elif ((defined HAVE_NEWLOCALE) && (defined HAVE_USELOCALE))
 
-  locale_t loc = newlocale(LC_NUMERIC, "C", NULL);
+  locale_t loc = newlocale(LC_NUMERIC_MASK, "C", NULL);
   uselocale(loc);
 
 #else

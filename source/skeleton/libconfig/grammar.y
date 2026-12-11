@@ -38,10 +38,8 @@
 #include "scanctx.h"
 #include "util.h"
 #include "wincompat.h"
-
-/* These declarations are provided to suppress compiler warnings. */
-extern int libconfig_yylex();
-extern int libconfig_yyget_lineno();
+#include "grammar.h"
+#include "scanner.h"
 
 static const char *err_array_elem_type = "mismatched element type in array";
 static const char *err_duplicate_setting = "duplicate setting name";

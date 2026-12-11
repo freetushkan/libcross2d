@@ -136,8 +136,8 @@ namespace c2d {
                 return {0, 0};
         }
 
-        return {m_radius * std::cos(deltaAngle * (float) (index - centerIndex) * pi / 180) + center.x,
-                -m_radius * std::sin(deltaAngle * (float) (index - centerIndex) * pi / 180) + center.y};
+        return {static_cast<float>(m_radius * std::cos(deltaAngle * (float) (index - centerIndex) * pi / 180) + center.x),
+                static_cast<float>(-m_radius * std::sin(deltaAngle * (float) (index - centerIndex) * pi / 180) + center.y)};
     }
 
 } // namespace sf

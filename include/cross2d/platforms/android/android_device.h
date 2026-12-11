@@ -7,7 +7,7 @@
 
 namespace c2d {
 
-    class ANDROIDDevice {
+    class ANDROIDDevice : public Device {
 
     public:
         static std::string getName();

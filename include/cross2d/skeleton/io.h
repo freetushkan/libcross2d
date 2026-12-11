@@ -5,6 +5,7 @@
 #ifndef CROSS2D_IO_H
 #define CROSS2D_IO_H
 
+#include <cstdint>
 #include <string>
 #include <vector>
 #include "cross2d/skeleton/sfml/Color.hpp"
@@ -27,7 +28,7 @@ namespace c2d {
             File() = default;
 
             File(const std::string &name, const std::string &path,
-                 Type type = Type::File, const size_t &size = 0) {
+                 Type type = Type::File, uint64_t size = 0) {
                 this->name = name;
                 this->path = path;
                 this->type = type;
@@ -40,7 +41,7 @@ namespace c2d {
 
             std::string name;
             std::string path;
-            size_t size = 0;
+            uint64_t size = 0;
             Type type = Type::Unknown;
         };
 

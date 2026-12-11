@@ -165,8 +165,8 @@ namespace c2d {
                             {
                                 (float) (bmfChar.xoffset + m_bmfont.info.outline),
                                 (float) (bmfChar.yoffset - m_bmfont.common.base + m_bmfont.info.outline),
-                                bmfChar.width,
-                                bmfChar.height
+                                static_cast<float>(bmfChar.width),
+                                static_cast<float>(bmfChar.height)
                             },
                             // texture rect
                             {
@@ -195,7 +195,7 @@ namespace c2d {
             return false;
         }
 
-        printf("BMFont::loadFromMemory: loaded %lu chars (size: %i, outline: %i, base: %i, line height: %i)\n",
+        printf("BMFont::loadFromMemory: loaded %zu chars (size: %i, outline: %i, base: %i, line height: %i)\n",
                m_bmfont.glyphs.size(), m_bmfont.info.fontSize, m_bmfont.info.outline,
                m_bmfont.common.base, m_bmfont.common.lineHeight);
 

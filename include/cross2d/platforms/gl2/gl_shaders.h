@@ -18,6 +18,9 @@ namespace c2d {
         GLShader(const std::string &name, const char *vertex, const char *fragment,
                  int vertexSize = 0, int fragmentSize = 0, const std::string &version = "100");
 
+        GLShader(const std::string &name, const unsigned char *vertex, const unsigned char *fragment,
+                 int vertexSize, int fragmentSize, const std::string &version = "100");
+
         ~GLShader() override;
 
         void SetUniformMatrix(const GLchar *n, const GLfloat *v);

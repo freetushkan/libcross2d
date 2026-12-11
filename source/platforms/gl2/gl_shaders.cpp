@@ -57,6 +57,11 @@ static GLuint compile(GLenum type, const char *source, int size = 0) {
     return handle;
 }
 
+GLShader::GLShader(const std::string &n, const unsigned char *vertex, const unsigned char *fragment,
+                   int vertexSize, int fragmentSize, const std::string &version)
+    : GLShader(n, reinterpret_cast<const char *>(vertex), reinterpret_cast<const char *>(fragment),
+               vertexSize, fragmentSize, version) {}
+
 GLShader::GLShader(const std::string &n, const char *vertex, const char *fragment,
                    int vertexSize, int fragmentSize, const std::string &version)
     : ShaderList::Shader(n) {
@@ -308,6 +313,9 @@ GLShaderList::GLShaderList() : ShaderList() {
     color = new GLShader("c2d-color", c2d_color_shader, c2d_color_shader_length, version);
     add(new GLShader("c2d-texture", c2d_texture_shader, c2d_texture_shader_length, version));
 
+#ifdef __C2D_BASIC_SHADERS_ONLY__
+    return;
+#else
     // that's all for the "retroid pocket 2"
     std::string device = C2DDevice::getName();
     if (device == "pocket2") {
@@ -375,6 +383,7 @@ GLShaderList::GLShaderList() : ShaderList() {
     add(new GLShader("sharp-xbrz-freescale", c2d_sharp_xbrz_freescale_shader, c2d_sharp_xbrz_freescale_shader_length,
                      version));
 #endif //__PS4__
+#endif // __C2D_BASIC_SHADERS_ONLY__
 #endif //__PS4__ / GL_SHADERS_BINARY
 }
 

@@ -61,7 +61,7 @@ Io::File POSIXIo::getFile(const std::string &path) {
 
     file.name = Utility::baseName(path);
     file.path = path;
-    file.size = (size_t) st.st_size;
+    file.size = static_cast<uint64_t>(st.st_size);
     file.type = S_ISDIR(st.st_mode) ? Type::Directory : Type::File;
 
     return file;
@@ -233,7 +233,7 @@ std::vector<Io::File> POSIXIo::getDirList(const std::string &path, bool sort, bo
 #else
                 struct stat st{};
                 if (stat(file.path.c_str(), &st) == 0) {
-                    file.size = (size_t) st.st_size;
+                    file.size = static_cast<uint64_t>(st.st_size);
                     file.type = S_ISDIR(st.st_mode) ? Type::Directory : Type::File;
                 }
 #endif
@@ -278,7 +278,7 @@ std::vector<Io::File> POSIXIo::findFiles(const std::string &path, const std::vec
 #else
                     struct stat st{};
                     if (stat(file.path.c_str(), &st) == 0) {
-                        file.size = (size_t) st.st_size;
+                        file.size = static_cast<uint64_t>(st.st_size);
                         file.type = S_ISDIR(st.st_mode) ? Type::Directory : Type::File;
                     }
 #endif
