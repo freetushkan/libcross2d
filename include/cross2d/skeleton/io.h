@@ -66,53 +66,53 @@ namespace c2d {
             m_data_path = path;
         }
 
-        virtual File getFile(const std::string &path) {
+        virtual File getFile(const std::string &) {
             return {};
         }
 
-        virtual bool exist(const std::string &path) {
+        virtual bool exist(const std::string &) {
             return false;
         };
 
-        virtual size_t getSize(const std::string &file) {
+        virtual size_t getSize(const std::string &) {
             return 0;
         };
 
-        virtual Type getType(const std::string &file) {
+        virtual Type getType(const std::string &) {
             return Type::Unknown;
         };
 
-        virtual bool create(const std::string &path) {
+        virtual bool create(const std::string &) {
             return false;
         };
 
-        virtual bool removeFile(const std::string &path) {
+        virtual bool removeFile(const std::string &) {
             return false;
         };
 
-        virtual bool removeDir(const std::string &path) {
+        virtual bool removeDir(const std::string &) {
             return false;
         };
 
-        virtual bool copy(const std::string &src, const std::string &dst,
-                          const std::function<void(File, File, float)> &callback = nullptr) {
+        virtual bool copy(const std::string &, const std::string &,
+                          const std::function<void(File, File, float)> & = nullptr) {
             return false;
         }
 
-        virtual std::vector<Io::File> getDirList(const std::string &path, bool sort = false, bool showHidden = false) {
+        virtual std::vector<Io::File> getDirList(const std::string &, bool = false, bool = false) {
             return {};
         };
 
-        virtual std::vector<File> findFiles(const std::string &path, const std::vector<std::string> &whitelist,
-                                            const std::string &blacklist = "", bool stopOnFirst = true) {
+        virtual std::vector<File> findFiles(const std::string &, const std::vector<std::string> &,
+                                            const std::string & = "", bool = true) {
             return {};
         }
 
-        virtual size_t read(const std::string &file, char *out, size_t size = 0, size_t offset = 0) {
+        virtual size_t read(const std::string &, char *, size_t = 0, size_t = 0) {
             return -1;
         }
 
-        virtual bool write(const std::string &file, const char *data, size_t size) {
+        virtual bool write(const std::string &, const char *, size_t) {
             return false;
         }
 
